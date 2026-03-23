@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        text-align: center;
+        color: white;
+    }
+
+    .container {
+        margin-top: 100px;
+    }
+
+    h1 {
+        font-size: 40px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+        font-size: 20px;
+        margin: 20px;
+        animation: fadeIn 4s ease-in-out;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 25px;
+        background: white;
+        color: #ff4d6d;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ffe6ec;
+    }
+
+    #hiddenMsg {
+        display: none;
+        font-size: 22px;
+        margin-top: 20px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Hey ❤️</h1>
+    <p>I know something feels different lately...</p>
+    <p>But you still mean everything to me 💕</p>
+
+    <button onclick="showMessage()">Click here 😌</button>
+
+    <p id="hiddenMsg">
+        I may not be perfect, but my feelings for you are real ❤️<br><br>
+        I miss your smile, your talks, your silly fights 🥺<br><br>
+        Please don't stay far from me...  
+        You're my favorite person 💖
+    </p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMsg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
